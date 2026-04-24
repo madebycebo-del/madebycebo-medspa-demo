@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import { ChevronRight, Star, MapPin, Phone, Instagram, Facebook, Calendar, ArrowRight } from "lucide-react";
+import { ChevronRight, Star, MapPin, Phone, Camera, MessageCircle, Calendar, ArrowRight } from "lucide-react";
 import Image from "next/image";
 
 export default function Home() {
@@ -182,10 +182,10 @@ export default function Home() {
             </p>
             <div className="flex space-x-4">
               <a href="#" className="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">
-                <Instagram className="w-5 h-5" />
+                <Camera className="w-5 h-5" />
               </a>
               <a href="#" className="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">
-                <Facebook className="w-5 h-5" />
+                <MessageCircle className="w-5 h-5" />
               </a>
             </div>
           </div>
